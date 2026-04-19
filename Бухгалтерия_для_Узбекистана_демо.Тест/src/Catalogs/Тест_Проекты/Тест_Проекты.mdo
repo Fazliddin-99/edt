@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="866e6527-74b3-4487-a30e-1b1512b9527f">
+  <producedTypes>
+    <objectType typeId="80b0eeb5-45a0-4620-99a4-b25ba7ef353f" valueTypeId="0da37d64-f0d1-4e52-8d63-0c32841e8fac"/>
+    <refType typeId="3e56d54a-3259-4a6a-a494-267b90c2f78f" valueTypeId="6f0c2974-a560-432b-b1c6-ec03827a2a04"/>
+    <selectionType typeId="b9914a7a-c358-4947-bb0a-f0e7d433d64e" valueTypeId="8a223312-751a-403d-80e6-204ca6120f1e"/>
+    <listType typeId="01d2fc4d-46d4-402f-a7bf-c5000aef25a6" valueTypeId="57ab3751-8fd4-4430-9ffb-d3fe4b8cdbdd"/>
+    <managerType typeId="4ebb3872-8ac4-4575-adbe-5c78e1443db4" valueTypeId="5bd39179-3b64-4402-8f38-70565d869c30"/>
+  </producedTypes>
+  <name>Тест_Проекты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Проекты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Тест_Проекты.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Тест_Проекты.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Проект</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Проекты</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Тест_Проекты.Form.ФормаЭлемента</defaultObjectForm>
+  <attributes uuid="3fde9c7e-684c-48e9-ad00-0740b91f2b02">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="fbcc2e6b-5741-47b8-bf22-15eb2918bb26">
+    <producedTypes>
+      <objectType typeId="f349fa62-a442-410d-a6ca-9f839cb5e336" valueTypeId="42d9a71e-9a9a-43cc-81e5-1f3af76c39f7"/>
+      <rowType typeId="12eb5acb-63ed-4c42-b967-3cbb4ea2ad24" valueTypeId="031eef0f-d865-49d7-83a1-9d504782e9f9"/>
+    </producedTypes>
+    <name>Участники</name>
+    <synonym>
+      <key>ru</key>
+      <value>Участники</value>
+    </synonym>
+    <attributes uuid="23ac3a0e-56af-464c-b69e-b4a9f934236c">
+      <name>Сотрудник</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сотрудник</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="cb9052e5-059a-4a47-8159-a67fc287e356">
+      <name>Роль</name>
+      <synonym>
+        <key>ru</key>
+        <value>Роль</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <forms uuid="c830cee4-9d75-4c7a-b533-d3cdc7068ab9">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="e66b2025-6626-4bea-9bcf-398d34102217" extendedConfigurationObject="30cb1ee5-7291-40a5-9709-8cf1aa7a12c3">
+  <producedTypes>
+    <objectType typeId="ad4d397a-86a5-4f5e-a936-b8c1d1b6b678" valueTypeId="86606614-e6cb-4da3-b7e0-c3391c25dc7f"/>
+    <refType typeId="062549f6-2948-46c8-a201-0798468ebd1f" valueTypeId="35f27a31-cc98-4b03-8b1e-e558d2c7a6a4"/>
+    <selectionType typeId="8ec8e250-b677-4ff5-bab1-8cc6143e2569" valueTypeId="822dacc7-72c1-4f94-9956-d52746ae2b09"/>
+    <listType typeId="035f14d2-7ad8-4912-8f04-1cf8fb6dbfe4" valueTypeId="80fe9bc7-3f4d-44c2-8bc9-4382e7b91d5e"/>
+    <managerType typeId="a7139fd1-40c9-4cb2-a185-b8e1f2096a35" valueTypeId="b4139c7f-9830-44cc-83ad-76c99a038761"/>
+  </producedTypes>
+  <name>dibank_Банки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <useStandardCommands>true</useStandardCommands>
+  <checkUnique>true</checkUnique>
+</mdclass:Catalog>
