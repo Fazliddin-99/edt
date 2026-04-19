@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c2ddd5fc-ed1d-4518-a433-1d9197415ad6">
+  <producedTypes>
+    <objectType typeId="22d44e56-a91f-4277-b472-42d7fdd1141d" valueTypeId="97bcbd3f-e14c-4d56-841a-bb8dd560979c"/>
+    <refType typeId="aa50fe02-837f-40c3-8bb7-38ff78058047" valueTypeId="33617a97-9420-4ab0-85e9-53aa1c004ac3"/>
+    <selectionType typeId="a62fef10-ac58-4a77-993e-430ffbf9bb49" valueTypeId="9124df57-c6a7-4e2d-a991-2073a5d3e2dc"/>
+    <listType typeId="cf718d9e-ffa8-4f35-89d6-50885550edb2" valueTypeId="aa84b990-ef44-493e-b8ec-bbe8ace25858"/>
+    <managerType typeId="4c99b2a2-3f6c-4b20-bd01-5d1436caf3b0" valueTypeId="697a3a74-21ae-4a50-9f07-6423e8a1be65"/>
+  </producedTypes>
+  <name>Тест_Справочник1</name>
+  <synonym>
+    <key>ru</key>
+    <value>Справочник1</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Тест_Справочник1.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Тест_Справочник1.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

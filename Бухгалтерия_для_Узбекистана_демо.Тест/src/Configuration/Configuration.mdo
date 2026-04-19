@@ -48,4 +48,6 @@
   <commonModules>CommonModule.Тест_ОбщийМодуль</commonModules>
   <catalogs>Catalog.dibank_Банки</catalogs>
   <catalogs>Catalog.Тест_Проекты</catalogs>
+  <catalogs>Catalog.Тест_Справочник</catalogs>
+  <catalogs>Catalog.Тест_Справочник1</catalogs>
 </mdclass:Configuration>
